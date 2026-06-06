@@ -36,7 +36,7 @@ void loop() {
 
     String url = server + "?temp=" + String(temp) + "&vib=" + String(vib);
 
-    http.begin(client, url);   // ✅ correct ESP8266 method
+    http.begin(client, url);   
 
     int httpCode = http.GET();
 
