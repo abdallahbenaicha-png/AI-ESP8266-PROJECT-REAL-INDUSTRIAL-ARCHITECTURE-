@@ -34,4 +34,9 @@ void loop() {
   }
 
   delay(3000);
+  if (response == "ALERT") {
+    digitalWrite(D1, HIGH); // LED ON
+} else {
+    digitalWrite(D1, LOW);
+}
 }
